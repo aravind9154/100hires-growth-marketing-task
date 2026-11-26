@@ -1,18 +1,10 @@
-# AI-Powered SEO Content Production Research
+# AI-powered SEO content production research
 
-## Project Overview
+This research examines how SEO practitioners combine AI, semantic SEO, content operations and editorial quality. Completed as part of the 100Hires Growth Marketing assignment, it brings together published practitioner material, structured analysis and a supporting Python transcript-collection utility.
 
-This repository contains research on AI-Powered SEO Content Production completed as part of the 100Hires Growth Marketing assignment.
+## Research approach
 
-The goal of this research is to identify leading practitioners actively sharing insights on AI-assisted content creation, semantic SEO, topical authority, content automation, search quality systems, and scalable SEO workflows.
-
-## Research Topic
-
-**AI-Powered SEO Content Production**
-
-## Research Objective
-
-The objective of this project is to analyze how experienced SEO professionals use AI, automation, semantic SEO, and content systems to improve content production and organic search performance.
+I selected 10 practitioners based on their published work in SEO, AI-assisted content production and search quality. The collection took place on June 17–19, 2026, covering material from April–June 2026. The research uses published material rather than interviews or endorsements.
 
 ## Selected Experts
 
@@ -37,94 +29,21 @@ These experts were selected because they:
 * Focus on semantic SEO, topical authority, content systems, and search quality
 * Provide high-signal educational content suitable for building future SEO playbooks
 
-## Research Collection Period
+## Research conclusions
 
-* Research Collection Dates: June 17–19, 2026
-* Content Review Period: April 2026 – June 2026
+The [theme synthesis](research/other/ai-seo-common-themes.md) identifies recurring emphasis on semantic relationships, topical coverage, structured content workflows and human editorial review. AI can support research and drafting, while fact-checking and expertise remain important to quality.
 
-## Repository Structure
+## Supporting work
 
-```text
-100hires-growth-marketing-task/
-│
-├── README.md
-│
-├── research/
-│   ├── methodology.md
-│   ├── sources.md
-│   ├── linkedin-posts/
-│   ├── youtube-transcripts/
-│   └── other/
-│       ├── README.md
-│       └── ai-seo-common-themes.md
-│
-└── scripts/
-    └── youtube_transcript_fetcher.py
+| Resource | Purpose |
+|---|---|
+| [Methodology](research/methodology.md) | Selection and collection approach |
+| [Sources](research/sources.md) | Practitioner references and review records |
+| [Theme synthesis](research/other/ai-seo-common-themes.md) | Recurring themes and differences |
+| [Python utility](scripts/youtube_transcript_fetcher.py) | Demonstration of transcript collection automation |
 
-```
+The outcome is a structured research repository for informing future SEO playbooks and content strategies.
 
-### methodology.md
+---
 
-Documents the research methodology, expert selection process, content collection approach, tools used, and repository organization.
-
-### sources.md
-
-Contains the list of selected experts, profile links, content review dates, annotations, and research references.
-
-### linkedin-posts/
-
-Contains LinkedIn content collected and organized by author.
-
-### youtube-transcripts/
-
-Contains YouTube research and transcript-based analysis organized by expert.
-
-### other/
-
-Contains additional supporting materials related to AI-powered SEO content production.
-
-### scripts/
-
-Contains supporting utility scripts used to demonstrate transcript collection and research automation workflows.
-
-#### youtube_transcript_fetcher.py
-
-A supporting utility script that demonstrates how YouTube transcripts can be collected programmatically for future research, content analysis, and workflow automation.
-
-## Research Materials Collected
-
-* LinkedIn posts
-* YouTube transcripts
-* Research methodology documentation
-* Transcript collection utility script
-* AI SEO common themes analysis
-* SEO strategy discussions
-* AI-assisted content production workflows
-* Semantic SEO research
-* Topical authority frameworks
-* Search quality and E-E-A-T insights
-* Content automation and scaling methodologies
-  
-## Key Learning Areas
-
-* AI-assisted content production
-* Semantic SEO
-* Topical authority development
-* Search quality systems
-* Content automation
-* SEO workflow optimization
-* Organic growth strategies
-
-## Outcome
-
-A structured research repository containing:
-
-* Expert research from 10 leading SEO practitioners
-* LinkedIn content analysis
-* YouTube transcript research
-* Research methodology documentation
-* AI SEO common themes analysis
-* Supporting transcript collection automation script
-* Supporting materials for future AI-powered SEO playbooks and content strategies
-
-The repository combines research organization, content analysis, theme extraction, and basic automation workflows to support future SEO research and playbook development.
+[Professional profile](https://github.com/aravind9154) · [COPLIT portfolio](https://github.com/aravind9154/COPLIT-Portfolio)
