@@ -8,11 +8,9 @@ AI-Powered SEO Content Production
 
 This research project focuses on identifying and analyzing leading experts who actively publish insights on AI-powered SEO content production. The collected research is intended to support the development of a practical playbook covering AI-assisted content workflows, semantic SEO, topical authority, search quality systems, content automation, and scalable content production.
 
-## Research Collection Period
+## Date provenance
 
-**Research Collection Dates:** June 17–19, 2026
-
-**Content Dates Reviewed:** April 2026 – June 2026
+Collection headers and summary dates differ, and source publication dates span multiple periods. Exact date windows are unresolved; original author records are retained for traceability.
 
 ---
 
@@ -22,14 +20,6 @@ This research project focuses on identifying and analyzing leading experts who a
 
 * LinkedIn: https://www.linkedin.com/in/koraygubur/
 * Website: https://www.holisticseo.digital/
-
-**Content Dates Reviewed**
-
-* April 2026 – June 2026
-
-**Research Collection Date**
-
-* June 17–19, 2026
 
 **Annotation**
 Koray is one of the leading voices in semantic SEO, topical authority, entity optimization, and knowledge graph-based search strategies. His research provides deep insights into AI-assisted content production and search engine understanding.
@@ -46,14 +36,6 @@ Koray is one of the leading voices in semantic SEO, topical authority, entity op
 **Profile Links**
 
 * LinkedIn: https://www.linkedin.com/in/kevin-indig/
-
-**Content Dates Reviewed**
-
-* April 2026 – June 2026
-
-**Research Collection Date**
-
-* June 17–19, 2026
 
 **Annotation**
 Kevin Indig publishes research-driven insights on AI search, organic growth, content strategy, and evolving search behavior. His work bridges SEO, product-led growth, and AI-driven content systems.
@@ -72,14 +54,6 @@ Kevin Indig publishes research-driven insights on AI search, organic growth, con
 * LinkedIn: https://www.linkedin.com/in/aleydasolis/
 * Website: https://www.orainti.com/
 
-**Content Dates Reviewed**
-
-* April 2026 – June 2026
-
-**Research Collection Date**
-
-* June 17–19, 2026
-
 **Annotation**
 Aleyda shares practical frameworks for SEO automation, AI-assisted workflows, international SEO, and adapting content strategies to changes in search behavior.
 
@@ -95,14 +69,6 @@ Aleyda shares practical frameworks for SEO automation, AI-assisted workflows, in
 **Profile Links**
 
 * LinkedIn: https://www.linkedin.com/in/lily-ray/
-
-**Content Dates Reviewed**
-
-* April 2026 – June 2026
-
-**Research Collection Date**
-
-* June 17–19, 2026
 
 **Annotation**
 Lily Ray focuses on Google's quality systems, E-E-A-T, AI-generated content evaluation, and the impact of algorithm updates on content performance.
@@ -120,14 +86,6 @@ Lily Ray focuses on Google's quality systems, E-E-A-T, AI-generated content eval
 
 * LinkedIn: https://www.linkedin.com/in/mariehaynes/
 
-**Content Dates Reviewed**
-
-* April 2026 – June 2026
-
-**Research Collection Date**
-
-* June 17–19, 2026
-
 **Annotation**
 Marie Haynes is known for expertise in Google quality systems, trust signals, AI content assessment, and search quality updates.
 
@@ -143,14 +101,6 @@ Marie Haynes is known for expertise in Google quality systems, trust signals, AI
 **Profile Links**
 
 * LinkedIn: https://www.linkedin.com/in/nickeubanks/
-
-**Content Dates Reviewed**
-
-* April 2026 – June 2026
-
-**Research Collection Date**
-
-* June 17–19, 2026
 
 **Annotation**
 Nick specializes in scalable SEO systems, content operations, keyword strategy, and growth-focused content production frameworks.
@@ -168,14 +118,6 @@ Nick specializes in scalable SEO systems, content operations, keyword strategy, 
 
 * LinkedIn: https://www.linkedin.com/in/mattdiggity/
 
-**Content Dates Reviewed**
-
-* April 2026 – June 2026
-
-**Research Collection Date**
-
-* June 17–19, 2026
-
 **Annotation**
 Matt Diggity shares practical SEO experiments, affiliate SEO methodologies, AI-assisted workflows, and content scaling strategies.
 
@@ -191,14 +133,6 @@ Matt Diggity shares practical SEO experiments, affiliate SEO methodologies, AI-a
 **Profile Links**
 
 * LinkedIn: https://www.linkedin.com/in/gael-breton/
-
-**Content Dates Reviewed**
-
-* April 2026 – June 2026
-
-**Research Collection Date**
-
-* June 17–19, 2026
 
 **Annotation**
 Gael Breton focuses on AI-powered SEO systems, content automation, niche site operations, and scalable publishing processes.
@@ -216,14 +150,6 @@ Gael Breton focuses on AI-powered SEO systems, content automation, niche site op
 
 * LinkedIn: https://www.linkedin.com/in/olaf-kopp/
 
-**Content Dates Reviewed**
-
-* April 2026 – June 2026
-
-**Research Collection Date**
-
-* June 17–19, 2026
-
 **Annotation**
 Olaf Kopp specializes in semantic SEO, entity optimization, generative search, vector-based search systems, and search knowledge modeling.
 
@@ -239,14 +165,6 @@ Olaf Kopp specializes in semantic SEO, entity optimization, generative search, v
 **Profile Links**
 
 * LinkedIn: https://www.linkedin.com/in/juliangoldie/
-
-**Content Dates Reviewed**
-
-* April 2026 – June 2026
-
-**Research Collection Date**
-
-* June 17–19, 2026
 
 **Annotation**
 Julian Goldie publishes content on AI SEO automation, programmatic SEO, backlink systems, content scaling, and growth-focused search strategies.
@@ -279,7 +197,7 @@ The research repository contains:
 
 * 10 expert profiles
 * LinkedIn content analysis
-* YouTube transcript analysis
+* YouTube material summaries and highlights
 * Research methodology documentation
 * Transcript collection automation utility
 * Supporting SEO research materials
