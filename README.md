@@ -4,7 +4,7 @@ This research examines how SEO practitioners combine AI, semantic SEO, content o
 
 ## Research approach
 
-I selected 10 practitioners based on their published work in SEO, AI-assisted content production and search quality. The collection took place on June 17–19, 2026, covering material from April–June 2026. The research uses published material rather than interviews or endorsements.
+I selected 10 practitioners based on their published work in SEO, AI-assisted content production and search quality. The recorded collection headers and summary dates differ, and the material spans multiple publication periods. Exact collection and publication windows remain unreconciled. The repository contains 100 recorded entries representing 99 distinct recorded URLs; this is not a claim of independent verification of every source. The research uses published material rather than interviews or endorsements.
 
 ## Selected Experts
 
