@@ -38,7 +38,7 @@ Only experts meeting multiple criteria were included to ensure dataset quality a
 The dataset is built using multiple content sources:
 
 - LinkedIn posts (primary source for short-form insights and strategy updates)
-- YouTube video transcripts (long-form educational content and frameworks)
+- YouTube video summaries and highlights (long-form educational content and frameworks)
 - Supporting materials such as blogs, case studies, and reports
 
 Each source is stored separately in structured folders for easier analysis.
@@ -47,12 +47,12 @@ Each source is stored separately in structured folders for easier analysis.
 
 ## Data Collection Process
 
-The following process was used to collect data:
+The documented collection approach was:
 
 1. Identify relevant experts based on selection criteria
-2. Extract LinkedIn posts manually or via scraping tools
-3. Fetch YouTube transcripts using API-based or automated scripts
-4. Store raw data in structured folders by author and content type
+2. Organize published LinkedIn material
+3. Collect YouTube material and prepare summaries or highlights; a transcript utility is included
+4. Store research notes by author and content type
 5. Standardize file naming for consistency and traceability
 
 ---
@@ -63,7 +63,7 @@ Collected data follows this pipeline: Collection → Cleaning → Structuring �
 
 
 ### Processing Steps:
-- Remove irrelevant or duplicate content
+- Review relevance and identify duplicates
 - Standardize formatting of posts and transcripts
 - Organize data by expert and platform
 - Tag content based on topic relevance (SEO, AI, growth strategy)
@@ -72,10 +72,10 @@ Collected data follows this pipeline: Collection → Cleaning → Structuring �
 
 ## Quality Control
 
-To ensure dataset reliability:
+The intended quality criteria were:
 
-- Only verified experts were included
-- Duplicate or low-quality content was filtered out
+- Practitioners were selected for topical relevance
+- Duplicate and low-quality content should be identified; one shared URL remains across author records
 - Content unrelated to SEO or growth marketing was excluded
 - Recent and relevant materials were prioritized
 
@@ -114,12 +114,4 @@ The final outcome of this research is a structured knowledge base that can be us
 
 ## Summary
 
-This methodology ensures that the dataset is:
-
-- Structured
-- Reproducible
-- Filtered for quality
-- Aligned with real-world AI SEO practices
-
-It forms the foundation for extracting actionable insights from practitioner-led content.
-
+The repository contains structured notes from ten practitioners, with 100 recorded entries and 99 distinct recorded URLs. Full raw transcripts, collection execution logs and a formal coding matrix are not established. Date discrepancies remain unresolved. The synthesis is qualitative and does not establish causal effects or independent replication.
